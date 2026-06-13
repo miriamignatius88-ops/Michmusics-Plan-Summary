@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MICHMUSICS Plan Summary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <div class="card">
+
+      <div class="hero">
+        <img src="https://fm-order-summary-card.vercel.app/assets/illustration-hero-38d7bf58.svg">
+      </div>
+
+      <div class="content">
+        <h1>MICHMUSICS Plan Summary</h1>
+        <p>
+          You can now listen to millions of songs, audiobooks, and podcasts 
+          through MICHMUSICS on any device anywhere,anytime!
+        </p>
+
+        <div class="plan">
+          <div>
+            <strong>Annual Plan</strong>
+            <p>$99.99/year</p>
+          </div>
+          <a href="#">Change</a>
+        </div>
+
+        <button class="primary-btn">Proceed to Payment</button>
+        <button class="cancel-btn">Cancel Order</button>
+
+      </div>
+    </div>
+  </main>
+
+  <script>
+  document.querySelector(".primary-btn").addEventListener("click", () => {
+    alert("Proceeding to payment...");
+  });
+
+  document.querySelector(".cancel-btn").addEventListener("click", () => {
+    alert("Order cancelled.");
+  });
+</script>
+
+</body>
+</html>
